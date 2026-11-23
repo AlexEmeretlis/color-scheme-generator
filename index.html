@@ -7,6 +7,23 @@
     <title>Color Scheme Generator by Alex</title>
 </head>
 <body>
-    
+    <main>
+        <form>
+            <label for="colorPicker">Choose a color:</label>
+            <input type="color" id="colorPicker">
+            <label for="scheme-mode">Choose a scheme:</label>
+            <select id="scheme-mode">
+                <option value="monochrome">Monochrome</option>
+                <option value="monochrome-dark">Monochrome Dark</option>
+                <option value="monochrome-light">Monochrome Light</option>
+                <option value="analogic">Analogic</option>
+                <option value="complement">Complement</option>
+                <option value="analogic-complement">Analogic Complement</option>
+                <option value="triad">Triad</option>
+                </select>
+                <button type="submit">Get Color Scheme</button>
+            </form>
+    </main>
+<script src="script.js"></script>
 </body>
 </html>
