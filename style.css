@@ -1,8 +1,36 @@
 body{
-    margin: 0;
+    margin: 0 auto;
+    max-width: 43.375rem;
+}
+
+.color-container {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+}
+
+.color-bar {
+    height: 550px;
+    width: 6.875rem;
+    text-align: center;
 }
 
 .color1 {
-    background-color: #000000;
-    height: 100px;
+    background-color: #F55A5A;
+}
+
+.color2 {
+    background-color: #2B283A;
+}
+
+.color3 {
+    background-color: #FBF3AB;
+}
+
+.color4 {
+    background-color: #AAD1B6;
+}
+
+.color5 {
+    background-color: #A626D3;
 }
