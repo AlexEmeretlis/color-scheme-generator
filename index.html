@@ -10,9 +10,9 @@
     <main>
         <form>
             <label for="colorPicker">Choose a color:</label>
-            <input type="color" id="colorPicker">
-            <label for="scheme-mode">Choose a scheme:</label>
-            <select id="scheme-mode">
+            <input type="color" id="colorPicker" value="#F55A5A">
+            <label for="mode">Choose a scheme:</label>
+            <select id="mode">
                 <option value="monochrome">Monochrome</option>
                 <option value="monochrome-dark">Monochrome Dark</option>
                 <option value="monochrome-light">Monochrome Light</option>
@@ -23,27 +23,8 @@
             </select>
             <button type="submit">Get Color Scheme</button>
         </form>
-        <section class="color-container">
-            <div>
-                <div class="color1 color-bar"></div>
-                <p>F55A5A</p>
-            </div>
-            <div>
-                <div class="color2 color-bar"></div>
-                <p>F5A55A</p>
-            </div>
-            <div>
-                <div class="color3 color-bar"></div>
-                <p>F5D55A</p>
-            </div>
-            <div>
-                <div class="color4 color-bar"></div>
-                <p>5AF5A5</p>
-            </div>
-            <div>
-                <div class="color5 color-bar"></div>
-                <p>5A5AF5</p>
-            </div>
+        <section id="color-container" class="color-container">
+           
         </section>
     </main>
 <script src="index.js"></script>

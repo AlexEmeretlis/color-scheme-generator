@@ -3,7 +3,7 @@ body{
     max-width: 43.375rem;
 }
 
-.color-container {
+#color-container {
     display: flex;
     justify-content: space-around;
     margin-top: 20px;
@@ -15,22 +15,7 @@ body{
     text-align: center;
 }
 
-.color1 {
-    background-color: #F55A5A;
-}
-
-.color2 {
-    background-color: #2B283A;
-}
-
-.color3 {
-    background-color: #FBF3AB;
-}
-
-.color4 {
-    background-color: #AAD1B6;
-}
-
-.color5 {
-    background-color: #A626D3;
+.color-item {
+    text-align: center;
+    
 }
