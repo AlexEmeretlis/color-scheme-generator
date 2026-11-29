@@ -23,13 +23,18 @@ document.addEventListener("submit", function (e) {
 
 document.addEventListener("click", function(e) {
     if (e.target.dataset.color) {
-        copyColor(e.target.dataset.color)
+        copyColor(e.target.dataset.color, e.target)
     }
 })
 
-function copyColor(hexValue) {
+function copyColor(hexValue,element) {
     navigator.clipboard.writeText(hexValue)
-    .then(() => console.log("Copied!"))
+        .then(() => {
+            element.textContent = "Copied!"
+            setTimeout(() => {
+                element.textContent = hexValue
+            }, 1000)
+        })
 }
 
 renderColorScheme()
