@@ -27,7 +27,7 @@ document.addEventListener("click", function(e) {
     }
 })
 
-function colorCopy(hexValue) {
+function copyColor(hexValue) {
     navigator.clipboard.writeText(hexValue)
     .then(() => console.log("Copied!"))
 }
