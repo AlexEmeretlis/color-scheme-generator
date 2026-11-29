@@ -32,7 +32,7 @@ form {
 }
 
 .color-item p {
-    font-family: inter, sans-serif;
+    font-family: "Inter", sans-serif;
     font-size: 0.75rem;
     margin: 0.3rem;
 }
@@ -48,7 +48,6 @@ form {
 }
 
 .mode {
-    width: 19.5rem;
     height: 2.625rem;
     flex: 1;
     padding: 0 0.5rem;
