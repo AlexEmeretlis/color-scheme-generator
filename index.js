@@ -9,7 +9,7 @@ function renderColorScheme() {
                 return `
                 <div class="color-item">
                     <div class="color-bar" style="background-color: ${color.hex.value}"></div>
-                        <p class="hex" data-color="${color.hex.value}">${color.hex.value}</p>
+                        <p data-color="${color.hex.value}">${color.hex.value}</p>
                 </div>`
             })
             document.getElementById("color-container").innerHTML = colorBars.join("")
