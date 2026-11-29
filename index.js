@@ -1,6 +1,4 @@
-
-document.addEventListener("submit", function (e) {
-    e.preventDefault()
+function renderColorScheme() {
     const colorPicker = document.getElementById("colorPicker").value.replace("#", "")
     const mode = document.getElementById("mode").value
 
@@ -16,4 +14,11 @@ document.addEventListener("submit", function (e) {
             })
             document.getElementById("color-container").innerHTML = colorBars.join("")
         })
+}
+
+document.addEventListener("submit", function (e) {
+    e.preventDefault()
+    renderColorScheme()
 })
+
+renderColorScheme()
