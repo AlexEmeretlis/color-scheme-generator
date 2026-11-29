@@ -31,6 +31,7 @@ form {
     
 }
 
+
 .btn {
     height: 2.625rem;
     width: 7.687rem;
@@ -44,6 +45,7 @@ form {
 .mode {
     width: 19.5rem;
     height: 2.625rem;
+    flex: 1;
     padding: 0 0.5rem;
     background-color: #1F293A;
     color: #D5D4D8;
