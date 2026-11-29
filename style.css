@@ -10,7 +10,8 @@ form {
     display: flex;
     justify-content: space-around;
     align-items: center;
-    margin-top: 20px;
+    margin: 20px 10px 0 10px;
+    gap: 5px;
 }
 
 #color-container {
@@ -21,7 +22,6 @@ form {
 
 .color-bar {
     height: 550px;
-    max-width: 6.875rem;
     text-align: center;
 }
 
